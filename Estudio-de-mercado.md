@@ -3,4 +3,5 @@ A través de esta encuesta para predominar el sabor más elegido y publicarlo al
  * venta de cremas:
  tenemos los siguientes sabores:
  coco,oreo,tres leches,mora.
+materias:Tecnología, aritmética, español y artística 
 
