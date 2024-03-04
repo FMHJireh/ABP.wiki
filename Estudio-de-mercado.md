@@ -1,7 +1,6 @@
- 1. En nuestro proyecto aplicaremos el muestreo aleatorio simple pensamos vender manillas y cremas; 
+ 1. En nuestro proyecto aplicaremos el muestreo aleatorio simple, pensamos vender cremas hechas por nosotras, donde decidiremos a través de una encuesta la elección de los sabores de las cremas.
+A través de esta encuesta para predominar el sabor más elegido y publicarlo al sitio web. ; 
  * venta de cremas:
  tenemos los siguientes sabores:
- oreo
- mango biche
- maracuyá
- coco
+ coco,oreo,tres leches,mora.
+
